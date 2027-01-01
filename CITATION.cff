@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use this dataset, please cite it as below."
+title: "Dielectric-Loaded Resonator: Material Property Measurement Dataset"
+authors:
+  - family-names: "Jeong"
+    given-names: "Junu"
+    affiliation: "Department of Physics, Stockholm University"
+    orcid: "https://orcid.org/0000-0003-0194-9587"
+version: "1.0.0"
+date-released: "2027-01-01"
+license: "CC-BY-4.0"
+url: "https://github.com/JunwooJeoung/dielectric-loaded-resonator"
+keywords:
+  - "dielectric-loaded resonator"
+  - "surface roughness"
+  - "copper"
+  - "microwave resonator"
