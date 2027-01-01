@@ -2,4 +2,4 @@
 
 > Material property measurement dataset at Stockholm University, SPIRAL lab
 
-- Project 1: Excess loss due to roughness surface of Copper
+- Project 1: Measurement of excess loss due to roughness surface of Copper (/CuRoughness)
