@@ -1,5 +1,7 @@
-# dielectric-loaded-resonator
+# Dielectric-Loaded Resonator
 
-> Material property measurement dataset at Stockholm University, SPIRAL lab
+Experimental datasets for material property measurements conducted at the [SPIRAL Lab](https://sites.google.com/view/spiralab), Stockholm University.
 
-- Project 1: Measurement of excess loss due to roughness surface of Copper (/CuRoughness)
+## Projects
+
+- **Project 1:** Measurement of excess loss due to the surface roughness of copper ([`CuRoughness`](./CuRoughness/))
